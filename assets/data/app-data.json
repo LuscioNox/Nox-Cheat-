@@ -1,0 +1,22 @@
+{
+  "appName": "NOX Cheats",
+  "version": "2.1.0",
+  "description": "Static data source for the NOX Cheats app. The admin panel can export updated game data in this shape.",
+  "games": [
+    { "title": "GTA 5", "color": "f9a825", "text": "GTA V" },
+    { "title": "GTA 4", "color": "455a64", "text": "GTA IV" },
+    { "title": "GTA San Andreas", "color": "e64a19", "text": "GTA SA" },
+    { "title": "GTA Vice City", "color": "c2185b", "text": "GTA VC" },
+    { "title": "GTA Liberty City Stories", "color": "303f9f", "text": "GTA LCS" },
+    { "title": "GTA Chinatown Wars", "color": "00796b", "text": "GTA CW" },
+    { "title": "GTA 2", "color": "616161", "text": "GTA 2" },
+    { "title": "GTA London 1969", "color": "8d6e63", "text": "GTA London" },
+    { "title": "GTA Advance", "color": "546e7a", "text": "GTA Advance" }
+  ],
+  "admin": {
+    "storageKey": "nox_admin_games",
+    "sessionKey": "nox_admin_session",
+    "defaultPin": "1234",
+    "note": "This is a static client-side admin panel for local content editing. Use a server backend before storing private production data."
+  }
+}
