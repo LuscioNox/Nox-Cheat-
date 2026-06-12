@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOX Cheats Gaming Hub</title>
+    <meta name="description" content="NOX Cheats Gaming Hub with GTA cheat codes, guides, companies, library, trailers, and game facts.">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="drawer" id="drawer" aria-label="Main menu">
+            <div class="drawer-brand">
+                <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png" alt="NOX logo">
+                <div>
+                    <strong>NOX Cheats</strong>
+                    <span>Gaming Hub</span>
+                </div>
+            </div>
+            <button class="drawer-link" data-menu="games"><i class="material-icons">sports_esports</i> Games</button>
+            <button class="drawer-link" data-menu="companies"><i class="material-icons">business</i> Game Companies</button>
+            <button class="drawer-link" data-menu="settings"><i class="material-icons">settings</i> Settings</button>
+            <button class="drawer-link" data-menu="about"><i class="material-icons">info</i> About</button>
+            <button class="drawer-link" data-menu="contact"><i class="material-icons">mail</i> Contact</button>
+            <a class="drawer-link" href="admin.html"><i class="material-icons">admin_panel_settings</i> Admin Panel</a>
+        </aside>
+
+        <div class="scrim" id="scrim"></div>
+
+        <header class="hub-header">
+            <button class="icon-button" id="menu-btn" aria-label="Open menu"><i class="material-icons">menu</i></button>
+            <div>
+                <p class="eyebrow">NOX Cheats</p>
+                <h1 id="page-title">Gaming Hub</h1>
+            </div>
+            <button class="icon-button" id="theme-btn" aria-label="Toggle dark mode"><i class="material-icons">dark_mode</i></button>
+        </header>
+
+        <main class="hub-content" id="app-content" tabindex="-1"></main>
+
+        <nav class="bottom-nav" aria-label="Bottom navigation">
+            <button class="bottom-tab active" data-tab="home"><i class="material-icons">home</i><span>Home</span></button>
+            <button class="bottom-tab" data-tab="search"><i class="material-icons">search</i><span>Search</span></button>
+            <button class="bottom-tab" data-tab="library"><i class="material-icons">bookmark</i><span>Library</span></button>
+            <button class="bottom-tab" data-tab="profile"><i class="material-icons">person</i><span>Profile</span></button>
+        </nav>
+    </div>
+
+    <div class="video-modal" id="video-modal" aria-hidden="true">
+        <div class="video-panel">
+            <button class="video-close" id="video-close" aria-label="Close video"><i class="material-icons">close</i></button>
+            <video id="trailer-video" controls playsinline webkit-playsinline></video>
+        </div>
+    </div>
+
+    <script src="assets/js/security.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

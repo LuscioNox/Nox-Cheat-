@@ -1,0 +1,635 @@
+{
+  "appName": "NOX Cheats Gaming Hub",
+  "version": "3.0.0",
+  "games": [
+    {
+      "id": "gta-5",
+      "title": "GTA 5",
+      "company": "Rockstar Games",
+      "releaseDate": "2013-09-17",
+      "description": "Open-world crime epic with online multiplayer, heists, vehicles, cheats, and a huge Los Santos sandbox.",
+      "image": "https://placehold.co/900x520/111827/ffffff?text=GTA+V",
+      "trending": true,
+      "featured": true,
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4",
+      "guide": "Complete guide for GTA 5: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA 5 story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA 5 has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/111827/ffffff?text=GTA+V",
+        "https://placehold.co/900x521/111827/ffffff?text=GTA+V",
+        "https://placehold.co/900x522/111827/ffffff?text=GTA+V"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-4",
+      "title": "GTA 4",
+      "company": "Rockstar Games",
+      "releaseDate": "2008-04-29",
+      "description": "A dark Liberty City story focused on Niko Bellic, choices, friendship, and realistic city physics.",
+      "image": "https://placehold.co/900x520/334155/ffffff?text=GTA+IV",
+      "trending": true,
+      "featured": true,
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4",
+      "guide": "Complete guide for GTA 4: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA 4 story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA 4 has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/334155/ffffff?text=GTA+IV",
+        "https://placehold.co/900x521/334155/ffffff?text=GTA+IV",
+        "https://placehold.co/900x522/334155/ffffff?text=GTA+IV"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-san-andreas",
+      "title": "GTA San Andreas",
+      "company": "Rockstar Games",
+      "releaseDate": "2004-10-26",
+      "description": "CJ returns to Grove Street in a huge state with RPG stats, gangs, and classic cheats.",
+      "image": "https://placehold.co/900x520/e64a19/ffffff?text=GTA+San+Andreas",
+      "trending": true,
+      "featured": true,
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4",
+      "guide": "Complete guide for GTA San Andreas: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA San Andreas story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA San Andreas has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/e64a19/ffffff?text=GTA+San+Andreas",
+        "https://placehold.co/900x521/e64a19/ffffff?text=GTA+San+Andreas",
+        "https://placehold.co/900x522/e64a19/ffffff?text=GTA+San+Andreas"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-vice-city",
+      "title": "GTA Vice City",
+      "company": "Rockstar Games",
+      "releaseDate": "2002-10-29",
+      "description": "A neon 1980s crime story with Tommy Vercetti, businesses, radio, and classic cheats.",
+      "image": "https://placehold.co/900x520/c2185b/ffffff?text=GTA+Vice+City",
+      "trending": false,
+      "featured": true,
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4",
+      "guide": "Complete guide for GTA Vice City: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA Vice City story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA Vice City has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/c2185b/ffffff?text=GTA+Vice+City",
+        "https://placehold.co/900x521/c2185b/ffffff?text=GTA+Vice+City",
+        "https://placehold.co/900x522/c2185b/ffffff?text=GTA+Vice+City"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories",
+      "title": "GTA Liberty City Stories",
+      "company": "Rockstar Games",
+      "releaseDate": "2005-10-24",
+      "description": "A portable Liberty City prequel with Toni Cipriani and classic GTA mission structure.",
+      "image": "https://placehold.co/900x520/303f9f/ffffff?text=GTA+LCS",
+      "trending": false,
+      "featured": false,
+      "trailerUrl": "",
+      "guide": "Complete guide for GTA Liberty City Stories: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA Liberty City Stories story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA Liberty City Stories has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/303f9f/ffffff?text=GTA+LCS",
+        "https://placehold.co/900x521/303f9f/ffffff?text=GTA+LCS",
+        "https://placehold.co/900x522/303f9f/ffffff?text=GTA+LCS"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-chinatown-wars",
+      "title": "GTA Chinatown Wars",
+      "company": "Rockstar Games",
+      "releaseDate": "2009-03-17",
+      "description": "A top-down handheld GTA with comic-book style presentation and fast mission design.",
+      "image": "https://placehold.co/900x520/00796b/ffffff?text=GTA+Chinatown+Wars",
+      "trending": false,
+      "featured": false,
+      "trailerUrl": "",
+      "guide": "Complete guide for GTA Chinatown Wars: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA Chinatown Wars story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA Chinatown Wars has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/00796b/ffffff?text=GTA+Chinatown+Wars",
+        "https://placehold.co/900x521/00796b/ffffff?text=GTA+Chinatown+Wars",
+        "https://placehold.co/900x522/00796b/ffffff?text=GTA+Chinatown+Wars"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-2",
+      "title": "GTA 2",
+      "company": "Rockstar Games",
+      "releaseDate": "1999-10-22",
+      "description": "Classic top-down GTA gameplay with gangs, respect meters, and chaotic city action.",
+      "image": "https://placehold.co/900x520/616161/ffffff?text=GTA+2",
+      "trending": false,
+      "featured": false,
+      "trailerUrl": "",
+      "guide": "Complete guide for GTA 2: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA 2 story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA 2 has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/616161/ffffff?text=GTA+2",
+        "https://placehold.co/900x521/616161/ffffff?text=GTA+2",
+        "https://placehold.co/900x522/616161/ffffff?text=GTA+2"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-london-1969",
+      "title": "GTA London 1969",
+      "company": "Rockstar Games",
+      "releaseDate": "1999-04-30",
+      "description": "A London expansion with British vehicles, slang, and classic top-down missions.",
+      "image": "https://placehold.co/900x520/8d6e63/ffffff?text=GTA+London",
+      "trending": false,
+      "featured": false,
+      "trailerUrl": "",
+      "guide": "Complete guide for GTA London 1969: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA London 1969 story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA London 1969 has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/8d6e63/ffffff?text=GTA+London",
+        "https://placehold.co/900x521/8d6e63/ffffff?text=GTA+London",
+        "https://placehold.co/900x522/8d6e63/ffffff?text=GTA+London"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    },
+    {
+      "id": "gta-advance",
+      "title": "GTA Advance",
+      "company": "Rockstar Games",
+      "releaseDate": "2004-10-25",
+      "description": "A portable top-down GTA adventure released for Game Boy Advance.",
+      "image": "https://placehold.co/900x520/546e7a/ffffff?text=GTA+Advance",
+      "trending": false,
+      "featured": false,
+      "trailerUrl": "",
+      "guide": "Complete guide for GTA Advance: explore the map, complete story missions, save often, collect weapons, and use safe houses before difficult missions.",
+      "storyGuide": "GTA Advance story guide: focus on main characters, unlock districts, and complete key missions before side content.",
+      "missionGuide": "Prepare armor, learn escape routes, upgrade vehicles, and retry checkpoints calmly.",
+      "completionGuide": "Finish story missions, collectibles, side activities, races, and hidden objectives.",
+      "tips": [
+        "Save before using risky cheats.",
+        "Keep armor stocked before difficult missions.",
+        "Explore side missions for rewards."
+      ],
+      "facts": [
+        "GTA Advance has hidden details and easter eggs.",
+        "Classic GTA entries are known for fan-favorite cheat codes."
+      ],
+      "screenshots": [
+        "https://placehold.co/900x520/546e7a/ffffff?text=GTA+Advance",
+        "https://placehold.co/900x521/546e7a/ffffff?text=GTA+Advance",
+        "https://placehold.co/900x522/546e7a/ffffff?text=GTA+Advance"
+      ],
+      "cheats": [
+        {
+          "title": "All Weapons",
+          "speech": "All Weapons cheat",
+          "legacyKey": "c1"
+        },
+        {
+          "title": "Max Health + Armor",
+          "speech": "Max Health and Armor cheat",
+          "legacyKey": "c2"
+        },
+        {
+          "title": "Wanted Level Down",
+          "speech": "Wanted Level Down cheat",
+          "legacyKey": "c3"
+        },
+        {
+          "title": "Spawn Sports Car",
+          "speech": "Spawn Sports Car cheat",
+          "legacyKey": "c4"
+        },
+        {
+          "title": "Lower Wanted Level",
+          "speech": "Lower Wanted Level cheat",
+          "legacyKey": "c5"
+        }
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "rockstar",
+      "name": "Rockstar Games",
+      "logo": "https://placehold.co/420x220/111827/ffffff?text=Rockstar+Games",
+      "description": "Creators of Grand Theft Auto, Red Dead Redemption, Max Payne, and other cinematic open-world games.",
+      "website": "https://www.rockstargames.com/",
+      "popularGames": [
+        "GTA 5",
+        "GTA San Andreas",
+        "Red Dead Redemption 2"
+      ],
+      "releaseInfo": "Rockstar Games has released and published popular games across console, PC, and mobile platforms.",
+      "screenshots": [
+        "https://placehold.co/420x220/111827/ffffff?text=Rockstar+Games",
+        "https://placehold.co/900x500/111827/ffffff?text=Rockstar+Games"
+      ],
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4"
+    },
+    {
+      "id": "ubisoft",
+      "name": "Ubisoft",
+      "logo": "https://placehold.co/420x220/2563eb/ffffff?text=Ubisoft",
+      "description": "Global publisher known for Assassin’s Creed, Far Cry, Watch Dogs, and Rainbow Six.",
+      "website": "https://www.ubisoft.com/",
+      "popularGames": [
+        "Assassin’s Creed",
+        "Far Cry",
+        "Watch Dogs"
+      ],
+      "releaseInfo": "Ubisoft has released and published popular games across console, PC, and mobile platforms.",
+      "screenshots": [
+        "https://placehold.co/420x220/2563eb/ffffff?text=Ubisoft",
+        "https://placehold.co/900x500/2563eb/ffffff?text=Ubisoft"
+      ],
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4"
+    },
+    {
+      "id": "ea",
+      "name": "Electronic Arts (EA)",
+      "logo": "https://placehold.co/420x220/0f172a/ffffff?text=Electronic+Arts+(EA)",
+      "description": "Publisher behind EA Sports FC, Battlefield, The Sims, Need for Speed, and Apex Legends.",
+      "website": "https://www.ea.com/",
+      "popularGames": [
+        "Battlefield",
+        "The Sims",
+        "Need for Speed"
+      ],
+      "releaseInfo": "Electronic Arts (EA) has released and published popular games across console, PC, and mobile platforms.",
+      "screenshots": [
+        "https://placehold.co/420x220/0f172a/ffffff?text=Electronic+Arts+(EA)",
+        "https://placehold.co/900x500/0f172a/ffffff?text=Electronic+Arts+(EA)"
+      ],
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4"
+    },
+    {
+      "id": "valve",
+      "name": "Valve",
+      "logo": "https://placehold.co/420x220/f97316/ffffff?text=Valve",
+      "description": "Developer and platform company behind Steam, Half-Life, Counter-Strike, Dota, and Portal.",
+      "website": "https://www.valvesoftware.com/",
+      "popularGames": [
+        "Half-Life",
+        "Counter-Strike",
+        "Dota 2"
+      ],
+      "releaseInfo": "Valve has released and published popular games across console, PC, and mobile platforms.",
+      "screenshots": [
+        "https://placehold.co/420x220/f97316/ffffff?text=Valve",
+        "https://placehold.co/900x500/f97316/ffffff?text=Valve"
+      ],
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4"
+    },
+    {
+      "id": "epic",
+      "name": "Epic Games",
+      "logo": "https://placehold.co/420x220/111827/ffffff?text=Epic+Games",
+      "description": "Creator of Fortnite, Unreal Engine, and the Epic Games Store.",
+      "website": "https://www.epicgames.com/",
+      "popularGames": [
+        "Fortnite",
+        "Unreal Tournament",
+        "Rocket League"
+      ],
+      "releaseInfo": "Epic Games has released and published popular games across console, PC, and mobile platforms.",
+      "screenshots": [
+        "https://placehold.co/420x220/111827/ffffff?text=Epic+Games",
+        "https://placehold.co/900x500/111827/ffffff?text=Epic+Games"
+      ],
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4"
+    },
+    {
+      "id": "cdpr",
+      "name": "CD Projekt Red",
+      "logo": "https://placehold.co/420x220/b91c1c/ffffff?text=CD+Projekt+Red",
+      "description": "Studio famous for The Witcher series and Cyberpunk 2077.",
+      "website": "https://www.cdprojektred.com/",
+      "popularGames": [
+        "The Witcher 3",
+        "Cyberpunk 2077"
+      ],
+      "releaseInfo": "CD Projekt Red has released and published popular games across console, PC, and mobile platforms.",
+      "screenshots": [
+        "https://placehold.co/420x220/b91c1c/ffffff?text=CD+Projekt+Red",
+        "https://placehold.co/900x500/b91c1c/ffffff?text=CD+Projekt+Red"
+      ],
+      "trailerUrl": "https://res.cloudinary.com/demo/video/upload/dog.mp4"
+    }
+  ],
+  "updates": [
+    {
+      "title": "Gaming Hub launched",
+      "text": "Home, Search, Library, Profile, guides, companies, trailers, facts, and admin data management added."
+    },
+    {
+      "title": "Existing cheats preserved",
+      "text": "PlayStation, Xbox, and PC cheat views remain available in game details."
+    }
+  ],
+  "admin": {
+    "storageKey": "nox_hub_data",
+    "sessionKey": "nox_admin_session",
+    "defaultPin": "1234",
+    "note": "Static client-side admin panel for local content editing. Use a real backend for production private data."
+  }
+}

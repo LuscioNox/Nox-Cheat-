@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOX Hub Admin</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+    <main class="admin-shell">
+        <section class="admin-card" id="login-panel">
+            <div class="admin-head">
+                <i class="material-icons">admin_panel_settings</i>
+                <div>
+                    <h1>NOX Admin Login</h1>
+                    <p>Manage games, guides, facts, cheats, screenshots, videos, and companies.</p>
+                </div>
+            </div>
+            <label class="admin-label" for="admin-pin">Admin PIN</label>
+            <input class="admin-input" id="admin-pin" type="password" inputmode="numeric" placeholder="Default PIN: 1234">
+            <button class="admin-btn primary" id="login-btn">Login</button>
+            <p class="admin-note">Static app note: this local PIN protects only this browser session. Use a real backend for production accounts.</p>
+        </section>
+
+        <section class="admin-card hidden" id="dashboard-panel">
+            <div class="admin-head split">
+                <div class="admin-title-row">
+                    <i class="material-icons">dashboard_customize</i>
+                    <div>
+                        <h1>NOX Gaming Hub Admin</h1>
+                        <p>Add and manage all local app data. Saved data appears in the app immediately.</p>
+                    </div>
+                </div>
+                <a class="admin-link" href="index.html">Open App</a>
+            </div>
+
+            <div class="admin-tabs">
+                <button class="admin-tab active" data-admin-tab="games">Games</button>
+                <button class="admin-tab" data-admin-tab="companies">Companies</button>
+                <button class="admin-tab" data-admin-tab="json">JSON Data</button>
+            </div>
+
+            <section class="admin-pane" id="pane-games">
+                <h2>Add / Update Game</h2>
+                <div class="admin-grid-form">
+                    <input class="admin-input" id="game-id" placeholder="Game ID (auto if empty)">
+                    <input class="admin-input" id="game-title" placeholder="Game name">
+                    <input class="admin-input" id="game-company" placeholder="Company name">
+                    <input class="admin-input" id="game-release" placeholder="Release date">
+                    <input class="admin-input" id="game-image" placeholder="Image URL">
+                    <input class="admin-input" id="game-video" placeholder="Cloudinary/direct video URL">
+                </div>
+                <textarea class="admin-input admin-textarea" id="game-description" placeholder="Short description"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-guide" placeholder="Complete game guide"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-story" placeholder="Story guide"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-mission" placeholder="Mission guide"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-completion" placeholder="Completion guide"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-tips" placeholder="Tips and tricks (one per line)"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-facts" placeholder="Game facts (one per line)"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-screenshots" placeholder="Screenshot image URLs (one per line)"></textarea>
+                <textarea class="admin-input admin-textarea" id="game-cheats" placeholder="Cheat codes/notes (one per line)"></textarea>
+                <div class="admin-actions">
+                    <button class="admin-btn primary" id="save-game-btn">Save Game</button>
+                    <button class="admin-btn" id="clear-game-btn">Clear Game Form</button>
+                </div>
+                <div class="admin-list" id="games-list"></div>
+            </section>
+
+            <section class="admin-pane hidden" id="pane-companies">
+                <h2>Add / Update Company</h2>
+                <div class="admin-grid-form">
+                    <input class="admin-input" id="company-id" placeholder="Company ID (auto if empty)">
+                    <input class="admin-input" id="company-name" placeholder="Company name">
+                    <input class="admin-input" id="company-logo" placeholder="Logo image URL">
+                    <input class="admin-input" id="company-website" placeholder="Official website URL">
+                    <input class="admin-input" id="company-video" placeholder="Cloudinary/direct video URL">
+                </div>
+                <textarea class="admin-input admin-textarea" id="company-description" placeholder="Description"></textarea>
+                <textarea class="admin-input admin-textarea" id="company-games" placeholder="Popular games (one per line)"></textarea>
+                <textarea class="admin-input admin-textarea" id="company-release" placeholder="Release information"></textarea>
+                <textarea class="admin-input admin-textarea" id="company-screenshots" placeholder="Screenshot URLs (one per line)"></textarea>
+                <div class="admin-actions">
+                    <button class="admin-btn primary" id="save-company-btn">Save Company</button>
+                    <button class="admin-btn" id="clear-company-btn">Clear Company Form</button>
+                </div>
+                <div class="admin-list" id="companies-list"></div>
+            </section>
+
+            <section class="admin-pane hidden" id="pane-json">
+                <h2>Full Data Management</h2>
+                <p class="admin-note">Use this for bulk import/export of games, guides, facts, cheat codes, screenshots, videos, companies, and updates.</p>
+                <textarea class="admin-input admin-json" id="json-editor"></textarea>
+                <div class="admin-actions">
+                    <button class="admin-btn primary" id="import-json-btn">Import JSON</button>
+                    <button class="admin-btn" id="copy-json-btn">Copy JSON</button>
+                    <button class="admin-btn" id="download-json-btn">Download JSON</button>
+                    <button class="admin-btn danger" id="reset-data-btn">Reset Local Data</button>
+                    <button class="admin-btn danger" id="logout-btn">Logout</button>
+                </div>
+            </section>
+
+            <div class="admin-status" id="admin-status">Ready.</div>
+        </section>
+    </main>
+
+    <script src="assets/js/security.js"></script>
+    <script src="assets/js/admin.js"></script>
+</body>
+</html>
